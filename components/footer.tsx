@@ -60,7 +60,7 @@ export function Footer() {
           <p className="mb-4 text-2xl font-semibold text-white">Merry Christmas & Happy New Year! 🎄✨</p>
 
           <p className="text-lg text-gray-400">
-            Made with <span className="text-red-500">❤️</span> for Christmas
+            Made with <span className="text-red-500">Durgesh ❤️</span> for Christmas
           </p>
 
           <div className="mt-8 text-sm text-gray-500">
